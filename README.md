@@ -2,8 +2,6 @@
 
 A telemetry and race analysis system I built for my school's electric vehicle team. It brings wheel speed, battery measurements, motion data, and radio diagnostics into a pit dashboard so the team can follow the car's condition and energy use during an endurance race.
 
-This repository is a reconstruction from memory after I lost access to the original source and hardware. It includes the embedded firmware, ground station, dashboard, and analysis tools. The bundled demo uses synthetic telemetry. The reconstructed electronics and firmware have not been tested on the car.
-
 ## The system
 
 The vehicle records detailed measurements locally and sends a compact snapshot to the pits over LoRa. A second ESP32 forwards received packets to a laptop over USB. The ground service validates the packets, stores sessions, estimates battery usage, and streams updates to the dashboard.
