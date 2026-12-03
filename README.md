@@ -250,7 +250,7 @@ Fitting requires calibrated real sessions. The optional training entry point rej
 
 The runner checks frontend state handling, type checking, lint, production build, packet decoding, fault recovery, SQLite ingestion, replay, battery math, strategy, dataset validation, SD conversion, and generated pin/CAD consistency. The native C++ test compares firmware bytes and COBS framing with the Python implementation. It requires a C++ compiler. GitHub Actions also declares firmware builds.
 
-Frontend checks and the production esbuild bundle passed in the reconstruction workspace. Ground tests outside FastAPI integration, simulation tests, SD conversion tests, and generation checks passed. FastAPI test-client startup previously hung during integration testing. The native C++/PlatformIO builds, native KiCad checks, and browser demonstration remain unverified. Test and build success in CI should be assessed from the actual workflow result.
+The full software suite passed outside the filesystem/network sandbox: 9 ground tests including FastAPI REST/WebSocket integration, 17 simulation and dataset tests including the Gymnasium checker, 2 SD conversion tests, and 4 frontend tests. Type checking, lint, the production esbuild bundle, and generation checks also passed. The sandbox caused the earlier FastAPI test-client hang. The native C++ test was skipped because a compiler was unavailable. PlatformIO builds, native KiCad checks, and browser demonstration remain unverified. Test and build success in CI should be assessed from the actual workflow result.
 
 | Directory | Contents |
 |---|---|
