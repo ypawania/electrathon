@@ -1,8 +1,12 @@
 # Electrathon telemetry
 
+![Electric race car 843 on the course](docs/images/electrathon-car.png)
+
 A telemetry and race analysis system I built for my school's electric vehicle team. It brings wheel speed, battery measurements, motion data, and radio diagnostics into a pit dashboard so the team can follow the car's condition and energy use during an endurance race.
 
 This repository is a reconstruction from memory after I lost access to the original source and hardware. It includes the embedded firmware, ground station, dashboard, and analysis tools. The bundled demo uses synthetic telemetry. The reconstructed electronics and firmware have not been tested on the car.
+
+![Electric vehicle race lineup with spectators beside the course](docs/images/electrathon-race-cropped.png)
 
 ## The system
 
@@ -128,7 +132,7 @@ The table uses manufacturer DevKitC v1.1 header numbering. Check the actual boar
 
 ### Schematic source and images
 
-Open [ev_telemetry.kicad_pro](hardware/kicad/ev_telemetry.kicad_pro) in KiCad, then open its Schematic Editor. The [pit receiver schematic](hardware/kicad/ground_receiver/ground_receiver.kicad_sch) is separate. The checked-in SVGs under `docs/schematics/` are generated connectivity and placement views. A native schematic image and car photos will be added when available.
+Open [ev_telemetry.kicad_pro](hardware/kicad/ev_telemetry.kicad_pro) in KiCad, then open its Schematic Editor. The [pit receiver schematic](hardware/kicad/ground_receiver/ground_receiver.kicad_sch) is separate. The checked-in SVGs under `docs/schematics/` are generated connectivity and placement views. A native schematic image will be added when available.
 
 In KiCad's Schematic Editor, use **File → Plot**, select SVG or PDF, and plot the sheet. With KiCad CLI installed, the equivalent export is:
 
