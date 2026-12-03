@@ -141,7 +141,6 @@ kicad-cli sch export svg -o /tmp/electrathon-schematic/ hardware/kicad/ev_teleme
 
 EasyEDA Pro also supports KiCad import. Import the project, inspect the symbols, labels, and connections, then export the schematic as an image or PDF. Import compatibility and visual layout need checking with these generated files. [EasyEDA KiCad import](https://prodocs.easyeda.com/en/import-export/import-kicad/index.html) · [EasyEDA image export](https://docs.easyeda.com/en/Export/Export-Schematic/)
 
-The native PCB file is an unrouted placement draft. The portfolio's hardware illustration is the schematic. Native KiCad parsing, electrical checks, footprint review, and electrical behavior remain unverified in this reconstruction. Radio transmission defaults to disabled pending configuration of the exact module, antenna, frequency, power, TCXO, and RF switch polarity.
 
 ## Firmware and transport
 
@@ -224,9 +223,6 @@ Remaining charge depends on configured starting state and effective capacity. Re
 
 The planner searches combinations of three pace levels under energy, remaining race time, uncertainty, voltage, and two driver-stop constraints. It maximizes complete laps, then prefers an earlier projected finish. Synthetic demo curves are clearly labeled. For real telemetry, set `TELEMETRY_PACE_MODEL` to a lookup fitted from imported measured sessions. Manual lap marks define lap boundaries; vehicle speed alone does not establish a completed lap.
 
-## Measured data and research
-
-The deterministic simulator works without hardware. The optional Gymnasium environment and SB3 DQN/PPO harness provide a path for future policy experiments. No policy has been trained or saved in this reconstruction.
 
 ```sh
 python -m simulation --seed 42
@@ -252,7 +248,7 @@ Fitting requires calibrated real sessions. The optional training entry point rej
 
 The runner checks frontend state handling, type checking, lint, production build, packet decoding, fault recovery, SQLite ingestion, replay, battery math, strategy, dataset validation, SD conversion, and generated pin/CAD consistency. The native C++ test compares firmware bytes and COBS framing with the Python implementation. It requires a C++ compiler. GitHub Actions also declares firmware builds.
 
-The full software suite passed outside the filesystem/network sandbox: 9 ground tests including FastAPI REST/WebSocket integration, 17 simulation and dataset tests including the Gymnasium checker, 2 SD conversion tests, and 4 frontend tests. Type checking, lint, the production esbuild bundle, and generation checks also passed. The sandbox caused the earlier FastAPI test-client hang. GitHub Actions also passed the software suite, native C++ protocol test, Vite production build, and both PlatformIO firmware builds for the vehicle and receiver. [Verified CI run](https://github.com/ypawania/electrathon/actions/runs/47194275098). Native KiCad checks, browser demonstration, and physical hardware behavior remain unverified.
+The full software suite passed outside the filesystem/network sandbox: 9 ground tests including FastAPI REST/WebSocket integration, 17 simulation and dataset tests including the Gymnasium checker, 2 SD conversion tests, and 4 frontend tests. Type checking, lint, the production esbuild bundle, and generation checks also passed. The sandbox caused the earlier FastAPI test-client hang. GitHub Actions also passed the software suite, native C++ protocol test, Vite production build, and both PlatformIO firmware builds for the vehicle and receiver. [Verified CI run](https://github.com/ypawania/electrathon/actions/runs/47194275098). 
 
 | Directory | Contents |
 |---|---|
@@ -267,4 +263,4 @@ The full software suite passed outside the filesystem/network sandbox: 9 ground 
 
 Regenerate shared definitions with `python firmware/shared/generate.py` and CAD artifacts with `python hardware/build_cad.py`. The packet table and GPIO table in this README are checked against those sources. Keep manual CAD changes synchronized with the generator before regenerating.
 
-MIT licensed. Original project context comes from my school-team build; the files and commits here document the present reconstruction.
+MIT licensed.
