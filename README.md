@@ -1,10 +1,17 @@
 # Electrathon telemetry
 
-![Electric race car 843 on the course](docs/images/electrathon-car.png)
-
 A telemetry and race analysis system I built for my school's electric vehicle team. It brings wheel speed, battery measurements, motion data, and radio diagnostics into a pit dashboard so the team can follow the car's condition and energy use during an endurance race.
 
+<p align="center">
+  <img src="docs/images/electrathon-car.png" alt="Electric race car 843 on the course" width="600">
+</p>
+
+<details>
+<summary>Race-day photo</summary>
+
 ![Electric vehicle race lineup with spectators beside the course](docs/images/electrathon-race-cropped.png)
+
+</details>
 
 ## The system
 
