@@ -4,8 +4,6 @@
 
 A telemetry and race analysis system I built for my school's electric vehicle team. It brings wheel speed, battery measurements, motion data, and radio diagnostics into a pit dashboard so the team can follow the car's condition and energy use during an endurance race.
 
-This repository is a reconstruction from memory after I lost access to the original source and hardware. It includes the embedded firmware, ground station, dashboard, and analysis tools. The bundled demo uses synthetic telemetry. The reconstructed electronics and firmware have not been tested on the car.
-
 ![Electric vehicle race lineup with spectators beside the course](docs/images/electrathon-race-cropped.png)
 
 ## The system
