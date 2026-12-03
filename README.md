@@ -6,13 +6,6 @@ A telemetry and race analysis system I built for my school's electric vehicle te
   <img src="docs/images/electrathon-car.png" alt="Electric race car 843 on the course" width="600">
 </p>
 
-<details>
-<summary>Race-day photo</summary>
-
-![Electric vehicle race lineup with spectators beside the course](docs/images/electrathon-race-cropped.png)
-
-</details>
-
 ## The system
 
 The vehicle records detailed measurements locally and sends a compact snapshot to the pits over LoRa. A second ESP32 forwards received packets to a laptop over USB. The ground service validates the packets, stores sessions, estimates battery usage, and streams updates to the dashboard.
