@@ -1,0 +1,374 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 2671" width="1100" height="2671"><rect width="1100" height="2671" fill="white"/><g font-family="monospace" fill="#183a39"><text x="30" y="26" font-size="20">Vehicle telemetry schematic connectivity</text><text x="30" y="46" font-size="13">Named nets join matching labels. Engineering draft.</text><text x="30" y="76" font-size="18" fill="#0b5652">Power and protection</text>
+<rect x="30" y="91" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="109" font-size="13" font-weight="bold">J1  J_POWER</text>
+<text x="40" y="125" font-size="10">1  BATT_BRANCH</text><path d="M158 122h25" stroke="#24806d"/><text x="189" y="125" font-size="10">BATT_BRANCH</text>
+<text x="40" y="138" font-size="10">2  GND</text><path d="M158 135h25" stroke="#24806d"/><text x="189" y="138" font-size="10">GND</text>
+<rect x="390" y="91" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="109" font-size="13" font-weight="bold">F1  Branch fuse review</text>
+<text x="400" y="125" font-size="10">1  1</text><path d="M518 122h25" stroke="#24806d"/><text x="549" y="125" font-size="10">BATT_BRANCH</text>
+<text x="400" y="138" font-size="10">2  2</text><path d="M518 135h25" stroke="#24806d"/><text x="549" y="138" font-size="10">FUSED</text>
+<rect x="750" y="91" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="109" font-size="13" font-weight="bold">D1  SS34 reverse diode</text>
+<text x="760" y="125" font-size="10">1  1</text><path d="M878 122h25" stroke="#24806d"/><text x="909" y="125" font-size="10">VIN_PROT</text>
+<text x="760" y="138" font-size="10">2  2</text><path d="M878 135h25" stroke="#24806d"/><text x="909" y="138" font-size="10">FUSED</text>
+<rect x="30" y="149" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="167" font-size="13" font-weight="bold">D2  SMBJ18A TVS</text>
+<text x="40" y="183" font-size="10">1  1</text><path d="M158 180h25" stroke="#24806d"/><text x="189" y="183" font-size="10">VIN_PROT</text>
+<text x="40" y="196" font-size="10">2  2</text><path d="M158 193h25" stroke="#24806d"/><text x="189" y="196" font-size="10">GND</text>
+<rect x="390" y="149" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="167" font-size="13" font-weight="bold">C1  10uF 50V</text>
+<text x="400" y="183" font-size="10">1  1</text><path d="M518 180h25" stroke="#24806d"/><text x="549" y="183" font-size="10">VIN_PROT</text>
+<text x="400" y="196" font-size="10">2  2</text><path d="M518 193h25" stroke="#24806d"/><text x="549" y="196" font-size="10">GND</text>
+<rect x="750" y="149" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="167" font-size="13" font-weight="bold">C2  220nF 50V</text>
+<text x="760" y="183" font-size="10">1  1</text><path d="M878 180h25" stroke="#24806d"/><text x="909" y="183" font-size="10">VIN_PROT</text>
+<text x="760" y="196" font-size="10">2  2</text><path d="M878 193h25" stroke="#24806d"/><text x="909" y="196" font-size="10">GND</text>
+<rect x="30" y="207" width="338" height="144" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="225" font-size="13" font-weight="bold">U1  LMR33630ADDA</text>
+<text x="40" y="241" font-size="10">1  PGND</text><path d="M158 238h25" stroke="#24806d"/><text x="189" y="241" font-size="10">GND</text>
+<text x="40" y="254" font-size="10">2  VIN</text><path d="M158 251h25" stroke="#24806d"/><text x="189" y="254" font-size="10">VIN_PROT</text>
+<text x="40" y="267" font-size="10">3  EN</text><path d="M158 264h25" stroke="#24806d"/><text x="189" y="267" font-size="10">VIN_PROT</text>
+<text x="40" y="280" font-size="10">4  PG</text><path d="M158 277h25" stroke="#24806d"/><text x="189" y="280" font-size="10">POWER_GOOD</text>
+<text x="40" y="293" font-size="10">5  FB</text><path d="M158 290h25" stroke="#24806d"/><text x="189" y="293" font-size="10">FB</text>
+<text x="40" y="306" font-size="10">6  VCC</text><path d="M158 303h25" stroke="#24806d"/><text x="189" y="306" font-size="10">BUCK_VCC</text>
+<text x="40" y="319" font-size="10">7  BOOT</text><path d="M158 316h25" stroke="#24806d"/><text x="189" y="319" font-size="10">BOOT</text>
+<text x="40" y="332" font-size="10">8  SW</text><path d="M158 329h25" stroke="#24806d"/><text x="189" y="332" font-size="10">SW</text>
+<text x="40" y="345" font-size="10">9  EP</text><path d="M158 342h25" stroke="#24806d"/><text x="189" y="345" font-size="10">GND</text>
+<rect x="390" y="207" width="338" height="144" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="225" font-size="13" font-weight="bold">C3  100nF 16V</text>
+<text x="400" y="241" font-size="10">1  1</text><path d="M518 238h25" stroke="#24806d"/><text x="549" y="241" font-size="10">BOOT</text>
+<text x="400" y="254" font-size="10">2  2</text><path d="M518 251h25" stroke="#24806d"/><text x="549" y="254" font-size="10">SW</text>
+<rect x="750" y="207" width="338" height="144" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="225" font-size="13" font-weight="bold">C4  1uF 16V</text>
+<text x="760" y="241" font-size="10">1  1</text><path d="M878 238h25" stroke="#24806d"/><text x="909" y="241" font-size="10">BUCK_VCC</text>
+<text x="760" y="254" font-size="10">2  2</text><path d="M878 251h25" stroke="#24806d"/><text x="909" y="254" font-size="10">GND</text>
+<rect x="30" y="356" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="374" font-size="13" font-weight="bold">L1  8uH target</text>
+<text x="40" y="390" font-size="10">1  1</text><path d="M158 387h25" stroke="#24806d"/><text x="189" y="390" font-size="10">SW</text>
+<text x="40" y="403" font-size="10">2  2</text><path d="M158 400h25" stroke="#24806d"/><text x="189" y="403" font-size="10">5V</text>
+<rect x="390" y="356" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="374" font-size="13" font-weight="bold">C5  22uF 16V</text>
+<text x="400" y="390" font-size="10">1  1</text><path d="M518 387h25" stroke="#24806d"/><text x="549" y="390" font-size="10">5V</text>
+<text x="400" y="403" font-size="10">2  2</text><path d="M518 400h25" stroke="#24806d"/><text x="549" y="403" font-size="10">GND</text>
+<rect x="750" y="356" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="374" font-size="13" font-weight="bold">C6  22uF 16V</text>
+<text x="760" y="390" font-size="10">1  1</text><path d="M878 387h25" stroke="#24806d"/><text x="909" y="390" font-size="10">5V</text>
+<text x="760" y="403" font-size="10">2  2</text><path d="M878 400h25" stroke="#24806d"/><text x="909" y="403" font-size="10">GND</text>
+<rect x="30" y="414" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="432" font-size="13" font-weight="bold">C7  22uF 16V</text>
+<text x="40" y="448" font-size="10">1  1</text><path d="M158 445h25" stroke="#24806d"/><text x="189" y="448" font-size="10">5V</text>
+<text x="40" y="461" font-size="10">2  2</text><path d="M158 458h25" stroke="#24806d"/><text x="189" y="461" font-size="10">GND</text>
+<rect x="390" y="414" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="432" font-size="13" font-weight="bold">C8  22uF 16V</text>
+<text x="400" y="448" font-size="10">1  1</text><path d="M518 445h25" stroke="#24806d"/><text x="549" y="448" font-size="10">5V</text>
+<text x="400" y="461" font-size="10">2  2</text><path d="M518 458h25" stroke="#24806d"/><text x="549" y="461" font-size="10">GND</text>
+<rect x="750" y="414" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="432" font-size="13" font-weight="bold">R1  100k 1%</text>
+<text x="760" y="448" font-size="10">1  1</text><path d="M878 445h25" stroke="#24806d"/><text x="909" y="448" font-size="10">5V</text>
+<text x="760" y="461" font-size="10">2  2</text><path d="M878 458h25" stroke="#24806d"/><text x="909" y="461" font-size="10">FB</text>
+<rect x="30" y="472" width="338" height="144" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="490" font-size="13" font-weight="bold">R2  24.9k 1%</text>
+<text x="40" y="506" font-size="10">1  1</text><path d="M158 503h25" stroke="#24806d"/><text x="189" y="506" font-size="10">FB</text>
+<text x="40" y="519" font-size="10">2  2</text><path d="M158 516h25" stroke="#24806d"/><text x="189" y="519" font-size="10">GND</text>
+<rect x="390" y="472" width="338" height="144" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="490" font-size="13" font-weight="bold">R3  100k</text>
+<text x="400" y="506" font-size="10">1  1</text><path d="M518 503h25" stroke="#24806d"/><text x="549" y="506" font-size="10">3V3</text>
+<text x="400" y="519" font-size="10">2  2</text><path d="M518 516h25" stroke="#24806d"/><text x="549" y="519" font-size="10">POWER_GOOD</text>
+<rect x="750" y="472" width="338" height="144" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="490" font-size="13" font-weight="bold">U2  TLV76733DGNR</text>
+<text x="760" y="506" font-size="10">1  OUT</text><path d="M878 503h25" stroke="#24806d"/><text x="909" y="506" font-size="10">3V3</text>
+<text x="760" y="519" font-size="10">2  SNS</text><path d="M878 516h25" stroke="#24806d"/><text x="909" y="519" font-size="10">3V3</text>
+<text x="760" y="532" font-size="10">3  NC</text><path d="M878 529h25" stroke="#24806d"/><text x="909" y="532" font-size="10">NC</text>
+<text x="760" y="545" font-size="10">4  GND</text><path d="M878 542h25" stroke="#24806d"/><text x="909" y="545" font-size="10">GND</text>
+<text x="760" y="558" font-size="10">5  EN</text><path d="M878 555h25" stroke="#24806d"/><text x="909" y="558" font-size="10">5V</text>
+<text x="760" y="571" font-size="10">6  GND</text><path d="M878 568h25" stroke="#24806d"/><text x="909" y="571" font-size="10">GND</text>
+<text x="760" y="584" font-size="10">7  NC</text><path d="M878 581h25" stroke="#24806d"/><text x="909" y="584" font-size="10">NC</text>
+<text x="760" y="597" font-size="10">8  IN</text><path d="M878 594h25" stroke="#24806d"/><text x="909" y="597" font-size="10">5V</text>
+<text x="760" y="610" font-size="10">9  EP</text><path d="M878 607h25" stroke="#24806d"/><text x="909" y="610" font-size="10">GND</text>
+<rect x="30" y="621" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="639" font-size="13" font-weight="bold">C9  4.7uF 16V</text>
+<text x="40" y="655" font-size="10">1  1</text><path d="M158 652h25" stroke="#24806d"/><text x="189" y="655" font-size="10">5V</text>
+<text x="40" y="668" font-size="10">2  2</text><path d="M158 665h25" stroke="#24806d"/><text x="189" y="668" font-size="10">GND</text>
+<rect x="390" y="621" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="639" font-size="13" font-weight="bold">C10  10uF 10V</text>
+<text x="400" y="655" font-size="10">1  1</text><path d="M518 652h25" stroke="#24806d"/><text x="549" y="655" font-size="10">3V3</text>
+<text x="400" y="668" font-size="10">2  2</text><path d="M518 665h25" stroke="#24806d"/><text x="549" y="668" font-size="10">GND</text>
+<rect x="750" y="621" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="639" font-size="13" font-weight="bold">TP1  VIN_PROT</text>
+<text x="760" y="655" font-size="10">1  VIN_PROT</text><path d="M878 652h25" stroke="#24806d"/><text x="909" y="655" font-size="10">VIN_PROT</text>
+<rect x="30" y="679" width="338" height="40" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="697" font-size="13" font-weight="bold">TP2  5V</text>
+<text x="40" y="713" font-size="10">1  5V</text><path d="M158 710h25" stroke="#24806d"/><text x="189" y="713" font-size="10">5V</text>
+<rect x="390" y="679" width="338" height="40" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="697" font-size="13" font-weight="bold">TP3  3V3</text>
+<text x="400" y="713" font-size="10">1  3V3</text><path d="M518 710h25" stroke="#24806d"/><text x="549" y="713" font-size="10">3V3</text>
+<rect x="750" y="679" width="338" height="40" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="697" font-size="13" font-weight="bold">TP4  GND</text>
+<text x="760" y="713" font-size="10">1  GND</text><path d="M878 710h25" stroke="#24806d"/><text x="909" y="713" font-size="10">GND</text>
+<text x="30" y="740" font-size="18" fill="#0b5652">MCU, boot and USB</text>
+<rect x="30" y="755" width="338" height="560" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="773" font-size="13" font-weight="bold">U3  ESP32-S3-WROOM-1-N8R8</text>
+<text x="40" y="789" font-size="10">1  GND</text><path d="M158 786h25" stroke="#24806d"/><text x="189" y="789" font-size="10">GND</text>
+<text x="40" y="802" font-size="10">2  3V3</text><path d="M158 799h25" stroke="#24806d"/><text x="189" y="802" font-size="10">3V3</text>
+<text x="40" y="815" font-size="10">3  EN</text><path d="M158 812h25" stroke="#24806d"/><text x="189" y="815" font-size="10">CHIP_EN</text>
+<text x="40" y="828" font-size="10">4  IO4</text><path d="M158 825h25" stroke="#24806d"/><text x="189" y="828" font-size="10">WHEEL</text>
+<text x="40" y="841" font-size="10">5  IO5</text><path d="M158 838h25" stroke="#24806d"/><text x="189" y="841" font-size="10">ONE_WIRE</text>
+<text x="40" y="854" font-size="10">6  IO6</text><path d="M158 851h25" stroke="#24806d"/><text x="189" y="854" font-size="10">IMU1_INT</text>
+<text x="40" y="867" font-size="10">7  IO7</text><path d="M158 864h25" stroke="#24806d"/><text x="189" y="867" font-size="10">IMU2_INT</text>
+<text x="40" y="880" font-size="10">8  IO15</text><path d="M158 877h25" stroke="#24806d"/><text x="189" y="880" font-size="10">RADIO_BUSY</text>
+<text x="40" y="893" font-size="10">9  IO16</text><path d="M158 890h25" stroke="#24806d"/><text x="189" y="893" font-size="10">RADIO_RESET</text>
+<text x="40" y="906" font-size="10">10  IO17</text><path d="M158 903h25" stroke="#24806d"/><text x="189" y="906" font-size="10">RADIO_TXEN</text>
+<text x="40" y="919" font-size="10">11  IO18</text><path d="M158 916h25" stroke="#24806d"/><text x="189" y="919" font-size="10">RADIO_RXEN</text>
+<text x="40" y="932" font-size="10">12  IO8</text><path d="M158 929h25" stroke="#24806d"/><text x="189" y="932" font-size="10">SDA</text>
+<text x="40" y="945" font-size="10">13  IO19</text><path d="M158 942h25" stroke="#24806d"/><text x="189" y="945" font-size="10">USB_DM</text>
+<text x="40" y="958" font-size="10">14  IO20</text><path d="M158 955h25" stroke="#24806d"/><text x="189" y="958" font-size="10">USB_DP</text>
+<text x="40" y="971" font-size="10">15  NC15</text><path d="M158 968h25" stroke="#24806d"/><text x="189" y="971" font-size="10">NC</text>
+<text x="40" y="984" font-size="10">16  NC16</text><path d="M158 981h25" stroke="#24806d"/><text x="189" y="984" font-size="10">NC</text>
+<text x="40" y="997" font-size="10">17  IO9</text><path d="M158 994h25" stroke="#24806d"/><text x="189" y="997" font-size="10">SCL</text>
+<text x="40" y="1010" font-size="10">18  IO10</text><path d="M158 1007h25" stroke="#24806d"/><text x="189" y="1010" font-size="10">RADIO_CS</text>
+<text x="40" y="1023" font-size="10">19  IO11</text><path d="M158 1020h25" stroke="#24806d"/><text x="189" y="1023" font-size="10">MOSI</text>
+<text x="40" y="1036" font-size="10">20  IO12</text><path d="M158 1033h25" stroke="#24806d"/><text x="189" y="1036" font-size="10">SCK</text>
+<text x="40" y="1049" font-size="10">21  IO13</text><path d="M158 1046h25" stroke="#24806d"/><text x="189" y="1049" font-size="10">MISO</text>
+<text x="40" y="1062" font-size="10">22  IO14</text><path d="M158 1059h25" stroke="#24806d"/><text x="189" y="1062" font-size="10">RADIO_IRQ</text>
+<text x="40" y="1075" font-size="10">23  IO21</text><path d="M158 1072h25" stroke="#24806d"/><text x="189" y="1075" font-size="10">SD_CS</text>
+<text x="40" y="1088" font-size="10">24  NC24</text><path d="M158 1085h25" stroke="#24806d"/><text x="189" y="1088" font-size="10">NC</text>
+<text x="40" y="1101" font-size="10">25  NC25</text><path d="M158 1098h25" stroke="#24806d"/><text x="189" y="1101" font-size="10">NC</text>
+<text x="40" y="1114" font-size="10">26  NC26</text><path d="M158 1111h25" stroke="#24806d"/><text x="189" y="1114" font-size="10">NC</text>
+<text x="40" y="1127" font-size="10">27  IO0</text><path d="M158 1124h25" stroke="#24806d"/><text x="189" y="1127" font-size="10">BOOT0</text>
+<text x="40" y="1140" font-size="10">28  NC28</text><path d="M158 1137h25" stroke="#24806d"/><text x="189" y="1140" font-size="10">NC</text>
+<text x="40" y="1153" font-size="10">29  NC29</text><path d="M158 1150h25" stroke="#24806d"/><text x="189" y="1153" font-size="10">NC</text>
+<text x="40" y="1166" font-size="10">30  NC30</text><path d="M158 1163h25" stroke="#24806d"/><text x="189" y="1166" font-size="10">NC</text>
+<text x="40" y="1179" font-size="10">31  NC31</text><path d="M158 1176h25" stroke="#24806d"/><text x="189" y="1179" font-size="10">NC</text>
+<text x="40" y="1192" font-size="10">32  IO39</text><path d="M158 1189h25" stroke="#24806d"/><text x="189" y="1192" font-size="10">POWER_GOOD</text>
+<text x="40" y="1205" font-size="10">33  NC33</text><path d="M158 1202h25" stroke="#24806d"/><text x="189" y="1205" font-size="10">NC</text>
+<text x="40" y="1218" font-size="10">34  IO41</text><path d="M158 1215h25" stroke="#24806d"/><text x="189" y="1218" font-size="10">STATUS_LED</text>
+<text x="40" y="1231" font-size="10">35  NC35</text><path d="M158 1228h25" stroke="#24806d"/><text x="189" y="1231" font-size="10">NC</text>
+<text x="40" y="1244" font-size="10">36  IO44</text><path d="M158 1241h25" stroke="#24806d"/><text x="189" y="1244" font-size="10">UART_RX</text>
+<text x="40" y="1257" font-size="10">37  IO43</text><path d="M158 1254h25" stroke="#24806d"/><text x="189" y="1257" font-size="10">UART_TX</text>
+<text x="40" y="1270" font-size="10">38  NC38</text><path d="M158 1267h25" stroke="#24806d"/><text x="189" y="1270" font-size="10">NC</text>
+<text x="40" y="1283" font-size="10">39  NC39</text><path d="M158 1280h25" stroke="#24806d"/><text x="189" y="1283" font-size="10">NC</text>
+<text x="40" y="1296" font-size="10">40  GND</text><path d="M158 1293h25" stroke="#24806d"/><text x="189" y="1296" font-size="10">GND</text>
+<text x="40" y="1309" font-size="10">41  EP</text><path d="M158 1306h25" stroke="#24806d"/><text x="189" y="1309" font-size="10">GND</text>
+<rect x="390" y="755" width="338" height="560" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="773" font-size="13" font-weight="bold">R4  10k</text>
+<text x="400" y="789" font-size="10">1  1</text><path d="M518 786h25" stroke="#24806d"/><text x="549" y="789" font-size="10">3V3</text>
+<text x="400" y="802" font-size="10">2  2</text><path d="M518 799h25" stroke="#24806d"/><text x="549" y="802" font-size="10">CHIP_EN</text>
+<rect x="750" y="755" width="338" height="560" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="773" font-size="13" font-weight="bold">C11  1uF</text>
+<text x="760" y="789" font-size="10">1  1</text><path d="M878 786h25" stroke="#24806d"/><text x="909" y="789" font-size="10">CHIP_EN</text>
+<text x="760" y="802" font-size="10">2  2</text><path d="M878 799h25" stroke="#24806d"/><text x="909" y="802" font-size="10">GND</text>
+<rect x="30" y="1320" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="1338" font-size="13" font-weight="bold">R5  10k</text>
+<text x="40" y="1354" font-size="10">1  1</text><path d="M158 1351h25" stroke="#24806d"/><text x="189" y="1354" font-size="10">3V3</text>
+<text x="40" y="1367" font-size="10">2  2</text><path d="M158 1364h25" stroke="#24806d"/><text x="189" y="1367" font-size="10">BOOT0</text>
+<rect x="390" y="1320" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="1338" font-size="13" font-weight="bold">C12  10uF</text>
+<text x="400" y="1354" font-size="10">1  1</text><path d="M518 1351h25" stroke="#24806d"/><text x="549" y="1354" font-size="10">3V3</text>
+<text x="400" y="1367" font-size="10">2  2</text><path d="M518 1364h25" stroke="#24806d"/><text x="549" y="1367" font-size="10">GND</text>
+<rect x="750" y="1320" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="1338" font-size="13" font-weight="bold">C13  100nF</text>
+<text x="760" y="1354" font-size="10">1  1</text><path d="M878 1351h25" stroke="#24806d"/><text x="909" y="1354" font-size="10">3V3</text>
+<text x="760" y="1367" font-size="10">2  2</text><path d="M878 1364h25" stroke="#24806d"/><text x="909" y="1367" font-size="10">GND</text>
+<rect x="30" y="1378" width="338" height="92" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="1396" font-size="13" font-weight="bold">J2  J_BOOT</text>
+<text x="40" y="1412" font-size="10">1  CHIP_EN</text><path d="M158 1409h25" stroke="#24806d"/><text x="189" y="1412" font-size="10">CHIP_EN</text>
+<text x="40" y="1425" font-size="10">2  BOOT0</text><path d="M158 1422h25" stroke="#24806d"/><text x="189" y="1425" font-size="10">BOOT0</text>
+<text x="40" y="1438" font-size="10">3  GND</text><path d="M158 1435h25" stroke="#24806d"/><text x="189" y="1438" font-size="10">GND</text>
+<text x="40" y="1451" font-size="10">4  UART_TX</text><path d="M158 1448h25" stroke="#24806d"/><text x="189" y="1451" font-size="10">UART_TX</text>
+<text x="40" y="1464" font-size="10">5  UART_RX</text><path d="M158 1461h25" stroke="#24806d"/><text x="189" y="1464" font-size="10">UART_RX</text>
+<rect x="390" y="1378" width="338" height="92" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="1396" font-size="13" font-weight="bold">J3  J_USB_DATA_ONLY</text>
+<text x="400" y="1412" font-size="10">1  USB_DP</text><path d="M518 1409h25" stroke="#24806d"/><text x="549" y="1412" font-size="10">USB_DP</text>
+<text x="400" y="1425" font-size="10">2  USB_DM</text><path d="M518 1422h25" stroke="#24806d"/><text x="549" y="1425" font-size="10">USB_DM</text>
+<text x="400" y="1438" font-size="10">3  GND</text><path d="M518 1435h25" stroke="#24806d"/><text x="549" y="1438" font-size="10">GND</text>
+<rect x="750" y="1378" width="338" height="92" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="1396" font-size="13" font-weight="bold">U4  TPD2EUSB30DRTR</text>
+<text x="760" y="1412" font-size="10">1  DP</text><path d="M878 1409h25" stroke="#24806d"/><text x="909" y="1412" font-size="10">USB_DP</text>
+<text x="760" y="1425" font-size="10">2  DM</text><path d="M878 1422h25" stroke="#24806d"/><text x="909" y="1425" font-size="10">USB_DM</text>
+<text x="760" y="1438" font-size="10">3  GND</text><path d="M878 1435h25" stroke="#24806d"/><text x="909" y="1438" font-size="10">GND</text>
+<rect x="30" y="1475" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="1493" font-size="13" font-weight="bold">R6  1k</text>
+<text x="40" y="1509" font-size="10">1  1</text><path d="M158 1506h25" stroke="#24806d"/><text x="189" y="1509" font-size="10">STATUS_LED</text>
+<text x="40" y="1522" font-size="10">2  2</text><path d="M158 1519h25" stroke="#24806d"/><text x="189" y="1522" font-size="10">LED_A</text>
+<rect x="390" y="1475" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="1493" font-size="13" font-weight="bold">D3  Status LED</text>
+<text x="400" y="1509" font-size="10">1  1</text><path d="M518 1506h25" stroke="#24806d"/><text x="549" y="1509" font-size="10">GND</text>
+<text x="400" y="1522" font-size="10">2  2</text><path d="M518 1519h25" stroke="#24806d"/><text x="549" y="1522" font-size="10">LED_A</text>
+<text x="30" y="1549" font-size="18" fill="#0b5652">Sensors and ADC</text>
+<rect x="30" y="1564" width="338" height="92" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="1582" font-size="13" font-weight="bold">J4  J_LEM</text>
+<text x="40" y="1598" font-size="10">1  5V</text><path d="M158 1595h25" stroke="#24806d"/><text x="189" y="1598" font-size="10">5V</text>
+<text x="40" y="1611" font-size="10">2  GND</text><path d="M158 1608h25" stroke="#24806d"/><text x="189" y="1611" font-size="10">GND</text>
+<text x="40" y="1624" font-size="10">3  VOUT_LEM</text><path d="M158 1621h25" stroke="#24806d"/><text x="189" y="1624" font-size="10">VOUT_LEM</text>
+<text x="40" y="1637" font-size="10">4  VREF_LEM</text><path d="M158 1634h25" stroke="#24806d"/><text x="189" y="1637" font-size="10">VREF_LEM</text>
+<text x="40" y="1650" font-size="10">5  OCD_LEM</text><path d="M158 1647h25" stroke="#24806d"/><text x="189" y="1650" font-size="10">OCD_LEM</text>
+<rect x="390" y="1564" width="338" height="92" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="1582" font-size="13" font-weight="bold">J5  J_WHEEL</text>
+<text x="400" y="1598" font-size="10">1  3V3</text><path d="M518 1595h25" stroke="#24806d"/><text x="549" y="1598" font-size="10">3V3</text>
+<text x="400" y="1611" font-size="10">2  GND</text><path d="M518 1608h25" stroke="#24806d"/><text x="549" y="1611" font-size="10">GND</text>
+<text x="400" y="1624" font-size="10">3  WHEEL_RAW</text><path d="M518 1621h25" stroke="#24806d"/><text x="549" y="1624" font-size="10">WHEEL_RAW</text>
+<rect x="750" y="1564" width="338" height="92" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="1582" font-size="13" font-weight="bold">J6  J_TEMP</text>
+<text x="760" y="1598" font-size="10">1  3V3</text><path d="M878 1595h25" stroke="#24806d"/><text x="909" y="1598" font-size="10">3V3</text>
+<text x="760" y="1611" font-size="10">2  GND</text><path d="M878 1608h25" stroke="#24806d"/><text x="909" y="1611" font-size="10">GND</text>
+<text x="760" y="1624" font-size="10">3  ONE_WIRE</text><path d="M878 1621h25" stroke="#24806d"/><text x="909" y="1624" font-size="10">ONE_WIRE</text>
+<rect x="30" y="1661" width="338" height="157" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="1679" font-size="13" font-weight="bold">J7  J_IMU1</text>
+<text x="40" y="1695" font-size="10">1  3V3</text><path d="M158 1692h25" stroke="#24806d"/><text x="189" y="1695" font-size="10">3V3</text>
+<text x="40" y="1708" font-size="10">2  GND</text><path d="M158 1705h25" stroke="#24806d"/><text x="189" y="1708" font-size="10">GND</text>
+<text x="40" y="1721" font-size="10">3  SDA</text><path d="M158 1718h25" stroke="#24806d"/><text x="189" y="1721" font-size="10">SDA</text>
+<text x="40" y="1734" font-size="10">4  SCL</text><path d="M158 1731h25" stroke="#24806d"/><text x="189" y="1734" font-size="10">SCL</text>
+<text x="40" y="1747" font-size="10">5  GND</text><path d="M158 1744h25" stroke="#24806d"/><text x="189" y="1747" font-size="10">GND</text>
+<text x="40" y="1760" font-size="10">6  IMU1_INT</text><path d="M158 1757h25" stroke="#24806d"/><text x="189" y="1760" font-size="10">IMU1_INT</text>
+<rect x="390" y="1661" width="338" height="157" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="1679" font-size="13" font-weight="bold">J8  J_IMU2</text>
+<text x="400" y="1695" font-size="10">1  3V3</text><path d="M518 1692h25" stroke="#24806d"/><text x="549" y="1695" font-size="10">3V3</text>
+<text x="400" y="1708" font-size="10">2  GND</text><path d="M518 1705h25" stroke="#24806d"/><text x="549" y="1708" font-size="10">GND</text>
+<text x="400" y="1721" font-size="10">3  SDA</text><path d="M518 1718h25" stroke="#24806d"/><text x="549" y="1721" font-size="10">SDA</text>
+<text x="400" y="1734" font-size="10">4  SCL</text><path d="M518 1731h25" stroke="#24806d"/><text x="549" y="1734" font-size="10">SCL</text>
+<text x="400" y="1747" font-size="10">5  3V3</text><path d="M518 1744h25" stroke="#24806d"/><text x="549" y="1747" font-size="10">3V3</text>
+<text x="400" y="1760" font-size="10">6  IMU2_INT</text><path d="M518 1757h25" stroke="#24806d"/><text x="549" y="1760" font-size="10">IMU2_INT</text>
+<rect x="750" y="1661" width="338" height="157" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="1679" font-size="13" font-weight="bold">U5  ADS1115IDGSR</text>
+<text x="760" y="1695" font-size="10">1  ADDR</text><path d="M878 1692h25" stroke="#24806d"/><text x="909" y="1695" font-size="10">GND</text>
+<text x="760" y="1708" font-size="10">2  ALERT</text><path d="M878 1705h25" stroke="#24806d"/><text x="909" y="1708" font-size="10">NC</text>
+<text x="760" y="1721" font-size="10">3  GND</text><path d="M878 1718h25" stroke="#24806d"/><text x="909" y="1721" font-size="10">GND</text>
+<text x="760" y="1734" font-size="10">4  AIN0</text><path d="M878 1731h25" stroke="#24806d"/><text x="909" y="1734" font-size="10">ADC_BATT</text>
+<text x="760" y="1747" font-size="10">5  AIN1</text><path d="M878 1744h25" stroke="#24806d"/><text x="909" y="1747" font-size="10">ADC_OUT</text>
+<text x="760" y="1760" font-size="10">6  AIN2</text><path d="M878 1757h25" stroke="#24806d"/><text x="909" y="1760" font-size="10">ADC_REF</text>
+<text x="760" y="1773" font-size="10">7  AIN3</text><path d="M878 1770h25" stroke="#24806d"/><text x="909" y="1773" font-size="10">AIN3</text>
+<text x="760" y="1786" font-size="10">8  VDD</text><path d="M878 1783h25" stroke="#24806d"/><text x="909" y="1786" font-size="10">3V3</text>
+<text x="760" y="1799" font-size="10">9  SDA</text><path d="M878 1796h25" stroke="#24806d"/><text x="909" y="1799" font-size="10">SDA</text>
+<text x="760" y="1812" font-size="10">10  SCL</text><path d="M878 1809h25" stroke="#24806d"/><text x="909" y="1812" font-size="10">SCL</text>
+<rect x="30" y="1823" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="1841" font-size="13" font-weight="bold">C14  100nF</text>
+<text x="40" y="1857" font-size="10">1  1</text><path d="M158 1854h25" stroke="#24806d"/><text x="189" y="1857" font-size="10">3V3</text>
+<text x="40" y="1870" font-size="10">2  2</text><path d="M158 1867h25" stroke="#24806d"/><text x="189" y="1870" font-size="10">GND</text>
+<rect x="390" y="1823" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="1841" font-size="13" font-weight="bold">R7  100k</text>
+<text x="400" y="1857" font-size="10">1  1</text><path d="M518 1854h25" stroke="#24806d"/><text x="549" y="1857" font-size="10">VIN_PROT</text>
+<text x="400" y="1870" font-size="10">2  2</text><path d="M518 1867h25" stroke="#24806d"/><text x="549" y="1870" font-size="10">ADC_BATT</text>
+<rect x="750" y="1823" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="1841" font-size="13" font-weight="bold">R8  15k</text>
+<text x="760" y="1857" font-size="10">1  1</text><path d="M878 1854h25" stroke="#24806d"/><text x="909" y="1857" font-size="10">ADC_BATT</text>
+<text x="760" y="1870" font-size="10">2  2</text><path d="M878 1867h25" stroke="#24806d"/><text x="909" y="1870" font-size="10">GND</text>
+<rect x="30" y="1881" width="338" height="66" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="1899" font-size="13" font-weight="bold">C15  100nF</text>
+<text x="40" y="1915" font-size="10">1  1</text><path d="M158 1912h25" stroke="#24806d"/><text x="189" y="1915" font-size="10">ADC_BATT</text>
+<text x="40" y="1928" font-size="10">2  2</text><path d="M158 1925h25" stroke="#24806d"/><text x="189" y="1928" font-size="10">GND</text>
+<rect x="390" y="1881" width="338" height="66" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="1899" font-size="13" font-weight="bold">U6  BAT54S</text>
+<text x="400" y="1915" font-size="10">1  A1</text><path d="M518 1912h25" stroke="#24806d"/><text x="549" y="1915" font-size="10">GND</text>
+<text x="400" y="1928" font-size="10">2  K2</text><path d="M518 1925h25" stroke="#24806d"/><text x="549" y="1928" font-size="10">3V3</text>
+<text x="400" y="1941" font-size="10">3  K1_A2</text><path d="M518 1938h25" stroke="#24806d"/><text x="549" y="1941" font-size="10">ADC_BATT</text>
+<rect x="750" y="1881" width="338" height="66" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="1899" font-size="13" font-weight="bold">R9  20k</text>
+<text x="760" y="1915" font-size="10">1  1</text><path d="M878 1912h25" stroke="#24806d"/><text x="909" y="1915" font-size="10">VOUT_LEM</text>
+<text x="760" y="1928" font-size="10">2  2</text><path d="M878 1925h25" stroke="#24806d"/><text x="909" y="1928" font-size="10">ADC_OUT</text>
+<rect x="30" y="1952" width="338" height="66" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="1970" font-size="13" font-weight="bold">R10  30k</text>
+<text x="40" y="1986" font-size="10">1  1</text><path d="M158 1983h25" stroke="#24806d"/><text x="189" y="1986" font-size="10">ADC_OUT</text>
+<text x="40" y="1999" font-size="10">2  2</text><path d="M158 1996h25" stroke="#24806d"/><text x="189" y="1999" font-size="10">GND</text>
+<rect x="390" y="1952" width="338" height="66" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="1970" font-size="13" font-weight="bold">C16  100nF</text>
+<text x="400" y="1986" font-size="10">1  1</text><path d="M518 1983h25" stroke="#24806d"/><text x="549" y="1986" font-size="10">ADC_OUT</text>
+<text x="400" y="1999" font-size="10">2  2</text><path d="M518 1996h25" stroke="#24806d"/><text x="549" y="1999" font-size="10">GND</text>
+<rect x="750" y="1952" width="338" height="66" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="1970" font-size="13" font-weight="bold">U7  BAT54S</text>
+<text x="760" y="1986" font-size="10">1  A1</text><path d="M878 1983h25" stroke="#24806d"/><text x="909" y="1986" font-size="10">GND</text>
+<text x="760" y="1999" font-size="10">2  K2</text><path d="M878 1996h25" stroke="#24806d"/><text x="909" y="1999" font-size="10">3V3</text>
+<text x="760" y="2012" font-size="10">3  K1_A2</text><path d="M878 2009h25" stroke="#24806d"/><text x="909" y="2012" font-size="10">ADC_OUT</text>
+<rect x="30" y="2023" width="338" height="66" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="2041" font-size="13" font-weight="bold">R11  10k</text>
+<text x="40" y="2057" font-size="10">1  1</text><path d="M158 2054h25" stroke="#24806d"/><text x="189" y="2057" font-size="10">VREF_LEM</text>
+<text x="40" y="2070" font-size="10">2  2</text><path d="M158 2067h25" stroke="#24806d"/><text x="189" y="2070" font-size="10">ADC_REF</text>
+<rect x="390" y="2023" width="338" height="66" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="2041" font-size="13" font-weight="bold">C17  10nF</text>
+<text x="400" y="2057" font-size="10">1  1</text><path d="M518 2054h25" stroke="#24806d"/><text x="549" y="2057" font-size="10">ADC_REF</text>
+<text x="400" y="2070" font-size="10">2  2</text><path d="M518 2067h25" stroke="#24806d"/><text x="549" y="2070" font-size="10">GND</text>
+<rect x="750" y="2023" width="338" height="66" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="2041" font-size="13" font-weight="bold">U8  BAT54S</text>
+<text x="760" y="2057" font-size="10">1  A1</text><path d="M878 2054h25" stroke="#24806d"/><text x="909" y="2057" font-size="10">GND</text>
+<text x="760" y="2070" font-size="10">2  K2</text><path d="M878 2067h25" stroke="#24806d"/><text x="909" y="2070" font-size="10">3V3</text>
+<text x="760" y="2083" font-size="10">3  K1_A2</text><path d="M878 2080h25" stroke="#24806d"/><text x="909" y="2083" font-size="10">ADC_REF</text>
+<rect x="30" y="2094" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="2112" font-size="13" font-weight="bold">TP5  AIN3</text>
+<text x="40" y="2128" font-size="10">1  AIN3</text><path d="M158 2125h25" stroke="#24806d"/><text x="189" y="2128" font-size="10">AIN3</text>
+<rect x="390" y="2094" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="2112" font-size="13" font-weight="bold">TP6  LEM OCD</text>
+<text x="400" y="2128" font-size="10">1  OCD_LEM</text><path d="M518 2125h25" stroke="#24806d"/><text x="549" y="2128" font-size="10">OCD_LEM</text>
+<rect x="750" y="2094" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="2112" font-size="13" font-weight="bold">R13  4.7k</text>
+<text x="760" y="2128" font-size="10">1  1</text><path d="M878 2125h25" stroke="#24806d"/><text x="909" y="2128" font-size="10">3V3</text>
+<text x="760" y="2141" font-size="10">2  2</text><path d="M878 2138h25" stroke="#24806d"/><text x="909" y="2141" font-size="10">SDA</text>
+<rect x="30" y="2152" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="2170" font-size="13" font-weight="bold">R14  4.7k</text>
+<text x="40" y="2186" font-size="10">1  1</text><path d="M158 2183h25" stroke="#24806d"/><text x="189" y="2186" font-size="10">3V3</text>
+<text x="40" y="2199" font-size="10">2  2</text><path d="M158 2196h25" stroke="#24806d"/><text x="189" y="2199" font-size="10">SCL</text>
+<rect x="390" y="2152" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="2170" font-size="13" font-weight="bold">R15  4.7k</text>
+<text x="400" y="2186" font-size="10">1  1</text><path d="M518 2183h25" stroke="#24806d"/><text x="549" y="2186" font-size="10">3V3</text>
+<text x="400" y="2199" font-size="10">2  2</text><path d="M518 2196h25" stroke="#24806d"/><text x="549" y="2199" font-size="10">ONE_WIRE</text>
+<rect x="750" y="2152" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="2170" font-size="13" font-weight="bold">R16  4.7k</text>
+<text x="760" y="2186" font-size="10">1  1</text><path d="M878 2183h25" stroke="#24806d"/><text x="909" y="2186" font-size="10">3V3</text>
+<text x="760" y="2199" font-size="10">2  2</text><path d="M878 2196h25" stroke="#24806d"/><text x="909" y="2199" font-size="10">WHEEL_RAW</text>
+<rect x="30" y="2210" width="338" height="66" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="2228" font-size="13" font-weight="bold">R17  1k</text>
+<text x="40" y="2244" font-size="10">1  1</text><path d="M158 2241h25" stroke="#24806d"/><text x="189" y="2244" font-size="10">WHEEL_RAW</text>
+<text x="40" y="2257" font-size="10">2  2</text><path d="M158 2254h25" stroke="#24806d"/><text x="189" y="2257" font-size="10">WHEEL</text>
+<rect x="390" y="2210" width="338" height="66" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="2228" font-size="13" font-weight="bold">C18  10nF</text>
+<text x="400" y="2244" font-size="10">1  1</text><path d="M518 2241h25" stroke="#24806d"/><text x="549" y="2244" font-size="10">WHEEL</text>
+<text x="400" y="2257" font-size="10">2  2</text><path d="M518 2254h25" stroke="#24806d"/><text x="549" y="2257" font-size="10">GND</text>
+<rect x="750" y="2210" width="338" height="66" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="2228" font-size="13" font-weight="bold">U9  BAT54S</text>
+<text x="760" y="2244" font-size="10">1  A1</text><path d="M878 2241h25" stroke="#24806d"/><text x="909" y="2244" font-size="10">GND</text>
+<text x="760" y="2257" font-size="10">2  K2</text><path d="M878 2254h25" stroke="#24806d"/><text x="909" y="2257" font-size="10">3V3</text>
+<text x="760" y="2270" font-size="10">3  K1_A2</text><path d="M878 2267h25" stroke="#24806d"/><text x="909" y="2270" font-size="10">WHEEL</text>
+<text x="30" y="2297" font-size="18" fill="#0b5652">Radio and storage</text>
+<rect x="30" y="2312" width="338" height="170" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="2330" font-size="13" font-weight="bold">J9  J_RADIO_CARRIER</text>
+<text x="40" y="2346" font-size="10">1  3V3</text><path d="M158 2343h25" stroke="#24806d"/><text x="189" y="2346" font-size="10">3V3</text>
+<text x="40" y="2359" font-size="10">2  GND</text><path d="M158 2356h25" stroke="#24806d"/><text x="189" y="2359" font-size="10">GND</text>
+<text x="40" y="2372" font-size="10">3  RADIO_CS</text><path d="M158 2369h25" stroke="#24806d"/><text x="189" y="2372" font-size="10">RADIO_CS</text>
+<text x="40" y="2385" font-size="10">4  SCK</text><path d="M158 2382h25" stroke="#24806d"/><text x="189" y="2385" font-size="10">SCK</text>
+<text x="40" y="2398" font-size="10">5  MOSI</text><path d="M158 2395h25" stroke="#24806d"/><text x="189" y="2398" font-size="10">MOSI</text>
+<text x="40" y="2411" font-size="10">6  MISO</text><path d="M158 2408h25" stroke="#24806d"/><text x="189" y="2411" font-size="10">MISO</text>
+<text x="40" y="2424" font-size="10">7  RADIO_RESET</text><path d="M158 2421h25" stroke="#24806d"/><text x="189" y="2424" font-size="10">RADIO_RESET</text>
+<text x="40" y="2437" font-size="10">8  RADIO_BUSY</text><path d="M158 2434h25" stroke="#24806d"/><text x="189" y="2437" font-size="10">RADIO_BUSY</text>
+<text x="40" y="2450" font-size="10">9  RADIO_RXEN</text><path d="M158 2447h25" stroke="#24806d"/><text x="189" y="2450" font-size="10">RADIO_RXEN</text>
+<text x="40" y="2463" font-size="10">10  RADIO_TXEN</text><path d="M158 2460h25" stroke="#24806d"/><text x="189" y="2463" font-size="10">RADIO_TXEN</text>
+<text x="40" y="2476" font-size="10">11  RADIO_IRQ</text><path d="M158 2473h25" stroke="#24806d"/><text x="189" y="2476" font-size="10">RADIO_IRQ</text>
+<rect x="390" y="2312" width="338" height="170" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="2330" font-size="13" font-weight="bold">C19  100nF</text>
+<text x="400" y="2346" font-size="10">1  1</text><path d="M518 2343h25" stroke="#24806d"/><text x="549" y="2346" font-size="10">3V3</text>
+<text x="400" y="2359" font-size="10">2  2</text><path d="M518 2356h25" stroke="#24806d"/><text x="549" y="2359" font-size="10">GND</text>
+<rect x="750" y="2312" width="338" height="170" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="2330" font-size="13" font-weight="bold">C20  47uF</text>
+<text x="760" y="2346" font-size="10">1  1</text><path d="M878 2343h25" stroke="#24806d"/><text x="909" y="2346" font-size="10">3V3</text>
+<text x="760" y="2359" font-size="10">2  2</text><path d="M878 2356h25" stroke="#24806d"/><text x="909" y="2359" font-size="10">GND</text>
+<rect x="30" y="2487" width="338" height="105" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="2505" font-size="13" font-weight="bold">J10  J_SD_CARRIER</text>
+<text x="40" y="2521" font-size="10">1  3V3</text><path d="M158 2518h25" stroke="#24806d"/><text x="189" y="2521" font-size="10">3V3</text>
+<text x="40" y="2534" font-size="10">2  GND</text><path d="M158 2531h25" stroke="#24806d"/><text x="189" y="2534" font-size="10">GND</text>
+<text x="40" y="2547" font-size="10">3  MOSI</text><path d="M158 2544h25" stroke="#24806d"/><text x="189" y="2547" font-size="10">MOSI</text>
+<text x="40" y="2560" font-size="10">4  MISO</text><path d="M158 2557h25" stroke="#24806d"/><text x="189" y="2560" font-size="10">MISO</text>
+<text x="40" y="2573" font-size="10">5  SCK</text><path d="M158 2570h25" stroke="#24806d"/><text x="189" y="2573" font-size="10">SCK</text>
+<text x="40" y="2586" font-size="10">6  SD_CS</text><path d="M158 2583h25" stroke="#24806d"/><text x="189" y="2586" font-size="10">SD_CS</text>
+<rect x="390" y="2487" width="338" height="105" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="2505" font-size="13" font-weight="bold">R18  10k</text>
+<text x="400" y="2521" font-size="10">1  1</text><path d="M518 2518h25" stroke="#24806d"/><text x="549" y="2521" font-size="10">3V3</text>
+<text x="400" y="2534" font-size="10">2  2</text><path d="M518 2531h25" stroke="#24806d"/><text x="549" y="2534" font-size="10">RADIO_CS</text>
+<rect x="750" y="2487" width="338" height="105" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="759" y="2505" font-size="13" font-weight="bold">R19  10k</text>
+<text x="760" y="2521" font-size="10">1  1</text><path d="M878 2518h25" stroke="#24806d"/><text x="909" y="2521" font-size="10">3V3</text>
+<text x="760" y="2534" font-size="10">2  2</text><path d="M878 2531h25" stroke="#24806d"/><text x="909" y="2534" font-size="10">SD_CS</text>
+<rect x="30" y="2597" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="2615" font-size="13" font-weight="bold">C21  47uF</text>
+<text x="40" y="2631" font-size="10">1  1</text><path d="M158 2628h25" stroke="#24806d"/><text x="189" y="2631" font-size="10">3V3</text>
+<text x="40" y="2644" font-size="10">2  2</text><path d="M158 2641h25" stroke="#24806d"/><text x="189" y="2644" font-size="10">GND</text>
+<rect x="390" y="2597" width="338" height="53" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="2615" font-size="13" font-weight="bold">C22  100nF</text>
+<text x="400" y="2631" font-size="10">1  1</text><path d="M518 2628h25" stroke="#24806d"/><text x="549" y="2631" font-size="10">3V3</text>
+<text x="400" y="2644" font-size="10">2  2</text><path d="M518 2641h25" stroke="#24806d"/><text x="549" y="2644" font-size="10">GND</text></g></svg>

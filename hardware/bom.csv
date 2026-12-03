@@ -1,0 +1,46 @@
+reference,qty,mpn_or_spec,value,package_or_mount,source,unit_price,availability_snapshot,review_status
+Bench controller,2,ESP32-S3-DevKitC-1-N8R8,8MB flash 8MB PSRAM,DevKitC module,https://documentation.espressif.com/api/resource/path/docs/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html,,Quote pending,Confirm board revision
+U3,1,ESP32-S3-WROOM-1-N8R8,8MB flash 8MB PSRAM,Module land pattern,https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf,,Quote pending,Verify land pattern and antenna clearance
+Radio,2,Core1262-HF,SX1262 850-930MHz,External carrier,https://www.waveshare.com/product/core1262-868m.htm,,Quote pending,Certification and antenna pending
+Radio antenna,2,Pending,50 ohm antenna and feed,Depends on approved radio,https://www.waveshare.com/wiki/Core1262-868M,,Quote pending,Use only approved module/antenna combination
+IMU,2,Adafruit 3886,MPU6050,External breakout,https://www.adafruit.com/product/3886,12.95 USD,Listed in stock in source checked 2026-11-26,Confirm address strap and fit
+U5,1,ADS1115IDGSR,16-bit ADC,VSSOP-10 DGS,https://www.ti.com/product/ADS1115,,Quote pending,Confirm local stock and footprint
+Bench ADC,1,Adafruit 1085,ADS1115 breakout,External breakout,https://www.adafruit.com/product/1085,,Quote pending,Optional
+Current sensor,1,HO 150-S-0100,150A nominal 5V,Remote aperture module,https://www.lem.com/sites/default/files/products_datasheets/ho_50__250-s_series.pdf,,Quote pending,Verify aperture and peak current
+Wheel sensor,1,DRV5023BIQLPG,Unipolar open-drain,TO-92,https://www.ti.com/product/DRV5023/part-details/DRV5023BIQLPG,,Quote pending,Qualify magnet and retention
+Temperature probe,1,Adafruit 381,DS18B20 probe,External probe,https://www.adafruit.com/product/381,,Quote pending,Confirm wire colors by actual lot
+SD carrier,1,Pending,Passive 3.3V SPI microSD module,External carrier,https://www.sdcard.org/developers/sd-standard-overview/,,Quote pending,Socket retention and bus release pending
+U1,1,LMR33630ADDA,400kHz 5V buck,HSOIC-8 DDA,https://www.ti.com/product/LMR33630,,Quote pending,Validate reference layout and isolation
+U2,1,TLV76733DGNR,3.3V LDO,HVSSOP-8 DGN,https://www.ti.com/product/TLV767/part-details/TLV76733DGNR,,Active per TI source checked 2026-11-26,Second buck only after thermal review
+U4,1,TPD2EUSB30DRTR,USB ESD,SOT-9X3 DRT,https://www.ti.com/product/TPD2EUSB30,,Quote pending,PCB land pattern pending
+U6-U9,4,BAT54S,Schottky dual series clamps,SOT-23,https://www.nexperia.com/product/BAT54S,,Quote pending,Verify leakage injection and startup
+D1,1,SS34,Series reverse-polarity diode,SMA,https://www.vishay.com/en/product/88746/,,Quote pending,Verify reverse transient and thermal performance
+D2,1,SMBJ18A,TVS candidate,SMB,https://www.littelfuse.com/products/tvs-diodes/surface-mount/smbj,,Quote pending,Verify actual surge regime and fuse coordination
+D3,1,Pending,Status LED,0603,, ,Quote pending,Select LED for 1k series resistance
+F1,1,Pending,Secondary branch fuse provision,1206 draft only,,,Quote pending,Separate source-side fuse sized for wiring and inrush
+L1,1,Pending,8uH target shielded inductor,Footprint pending,https://www.ti.com/lit/ds/symlink/lmr33630.pdf,,Quote pending,Validate saturation and thermal derating
+C1,1,Pending,10uF 50V X7R,1210,,,Quote pending,Confirm effective capacitance at VIN
+C2,1,Pending,220nF 50V X7R,0603,,,Quote pending,Verify placement next to VIN/PGND
+C3,1,Pending,100nF 16V X7R,0603,,,Quote pending,BOOT-SW
+C4,1,Pending,1uF 16V X7R,0603,,,Quote pending,VCC bypass
+C5-C8,4,Pending,22uF 16V X7R,1210,,,Quote pending,Confirm effective capacitance and loop stability
+C9,1,Pending,4.7uF 16V X7R,0805,,,Quote pending,LDO input
+C10 C12,2,Pending,10uF 10V X7R,0805,,,Quote pending,LDO and MCU rails
+C11,1,Pending,1uF X7R,0603,,,Quote pending,Reset timing
+C13 C14 C15 C16 C19 C22,6,Pending,100nF X7R,0603,,,Quote pending,Bypass and analog filters
+C17 C18,2,Pending,10nF X7R,0603,,,Quote pending,VREF and Hall filter
+C20 C21,2,Pending,47uF X7R,1210,,,Quote pending,Check DC bias and simultaneous bursts
+R1 R3 R7,3,Pending,100k 1%,0603,,,Quote pending,Feedback PG and V sense
+R2,1,Pending,24.9k 1%,0603,,,Quote pending,Buck feedback
+R4 R5 R11 R18 R19,5,Pending,10k 1%,0603,,,Quote pending,Pullups and VREF filter
+R6 R17,2,Pending,1k 1%,0603,,,Quote pending,LED and wheel input
+R8,1,Pending,15k 0.1%,0603,,,Quote pending,Voltage divider match
+R9,1,Pending,20k 0.1%,0603,,,Quote pending,VOUT divider top
+R10,1,Pending,30k 0.1%,0603,,,Quote pending,VOUT divider bottom
+R13-R16,4,Pending,4.7k 1%,0603,,,Quote pending,Bus and sensor pullups
+J4,1,B5B-PH-K-S,Five-position keyed board header,JST PH 2.0mm,https://www.jst-mfg.com/product/detail_e.php?series=199,,Quote pending,Use PHR-5 and compatible contacts on mating cable ends
+J2 J3 J5-J8 J10,7,JST PH family,See connector model and pin count,2.0mm keyed,https://www.jst-mfg.com/product/detail_e.php?series=199,,Quote pending,Validate mating view and cable retention
+J1,1,Pending,Branch input connection,PH drafting geometry only,,,Quote pending,Release requires approved connector and minimum wiring gauge
+J9,1,Pending,11-pin carrier interface,2.54mm draft header,,,Quote pending,Finalize keyed carrier harness
+TP1-TP6,6,PCB test pads,Test and ground access,1.5mm draft pads,,,PCB feature,Verify probe access
+Battery,1,Interstate MTX-35,12V AGM vehicle battery,Vehicle installation,https://www.interstatebatteries.com/en-ca/products/mtx-35,,Quote pending,Organizer specification

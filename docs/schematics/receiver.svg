@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 425" width="1100" height="425"><rect width="1100" height="425" fill="white"/><g font-family="monospace" fill="#183a39"><text x="30" y="26" font-size="20">Pit receiver schematic connectivity</text><text x="30" y="46" font-size="13">Named nets join matching labels. Engineering draft.</text><text x="30" y="76" font-size="18" fill="#0b5652">Radio and storage</text>
+<rect x="30" y="91" width="338" height="313" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="39" y="109" font-size="13" font-weight="bold">J1  DevKitC v1.1 header J1</text>
+<text x="40" y="125" font-size="10">1  3V3</text><path d="M158 122h25" stroke="#24806d"/><text x="189" y="125" font-size="10">3V3</text>
+<text x="40" y="138" font-size="10">2  Unused2</text><path d="M158 135h25" stroke="#24806d"/><text x="189" y="138" font-size="10">NC</text>
+<text x="40" y="151" font-size="10">3  Unused3</text><path d="M158 148h25" stroke="#24806d"/><text x="189" y="151" font-size="10">NC</text>
+<text x="40" y="164" font-size="10">4  Unused4</text><path d="M158 161h25" stroke="#24806d"/><text x="189" y="164" font-size="10">NC</text>
+<text x="40" y="177" font-size="10">5  Unused5</text><path d="M158 174h25" stroke="#24806d"/><text x="189" y="177" font-size="10">NC</text>
+<text x="40" y="190" font-size="10">6  Unused6</text><path d="M158 187h25" stroke="#24806d"/><text x="189" y="190" font-size="10">NC</text>
+<text x="40" y="203" font-size="10">7  Unused7</text><path d="M158 200h25" stroke="#24806d"/><text x="189" y="203" font-size="10">NC</text>
+<text x="40" y="216" font-size="10">8  IO15</text><path d="M158 213h25" stroke="#24806d"/><text x="189" y="216" font-size="10">RADIO_BUSY</text>
+<text x="40" y="229" font-size="10">9  IO16</text><path d="M158 226h25" stroke="#24806d"/><text x="189" y="229" font-size="10">RADIO_RESET</text>
+<text x="40" y="242" font-size="10">10  IO17</text><path d="M158 239h25" stroke="#24806d"/><text x="189" y="242" font-size="10">RADIO_TXEN</text>
+<text x="40" y="255" font-size="10">11  IO18</text><path d="M158 252h25" stroke="#24806d"/><text x="189" y="255" font-size="10">RADIO_RXEN</text>
+<text x="40" y="268" font-size="10">12  Unused12</text><path d="M158 265h25" stroke="#24806d"/><text x="189" y="268" font-size="10">NC</text>
+<text x="40" y="281" font-size="10">13  Unused13</text><path d="M158 278h25" stroke="#24806d"/><text x="189" y="281" font-size="10">NC</text>
+<text x="40" y="294" font-size="10">14  Unused14</text><path d="M158 291h25" stroke="#24806d"/><text x="189" y="294" font-size="10">NC</text>
+<text x="40" y="307" font-size="10">15  Unused15</text><path d="M158 304h25" stroke="#24806d"/><text x="189" y="307" font-size="10">NC</text>
+<text x="40" y="320" font-size="10">16  IO10</text><path d="M158 317h25" stroke="#24806d"/><text x="189" y="320" font-size="10">RADIO_CS</text>
+<text x="40" y="333" font-size="10">17  IO11</text><path d="M158 330h25" stroke="#24806d"/><text x="189" y="333" font-size="10">MOSI</text>
+<text x="40" y="346" font-size="10">18  IO12</text><path d="M158 343h25" stroke="#24806d"/><text x="189" y="346" font-size="10">SCK</text>
+<text x="40" y="359" font-size="10">19  IO13</text><path d="M158 356h25" stroke="#24806d"/><text x="189" y="359" font-size="10">MISO</text>
+<text x="40" y="372" font-size="10">20  IO14</text><path d="M158 369h25" stroke="#24806d"/><text x="189" y="372" font-size="10">RADIO_IRQ</text>
+<text x="40" y="385" font-size="10">21  Unused21</text><path d="M158 382h25" stroke="#24806d"/><text x="189" y="385" font-size="10">NC</text>
+<text x="40" y="398" font-size="10">22  G</text><path d="M158 395h25" stroke="#24806d"/><text x="189" y="398" font-size="10">GND</text>
+<rect x="390" y="91" width="338" height="313" rx="3" fill="#f1f6f4" stroke="#b5ccbf"/>
+<text x="399" y="109" font-size="13" font-weight="bold">J2  J_RADIO_CARRIER</text>
+<text x="400" y="125" font-size="10">1  3V3</text><path d="M518 122h25" stroke="#24806d"/><text x="549" y="125" font-size="10">3V3</text>
+<text x="400" y="138" font-size="10">2  GND</text><path d="M518 135h25" stroke="#24806d"/><text x="549" y="138" font-size="10">GND</text>
+<text x="400" y="151" font-size="10">3  RADIO_CS</text><path d="M518 148h25" stroke="#24806d"/><text x="549" y="151" font-size="10">RADIO_CS</text>
+<text x="400" y="164" font-size="10">4  SCK</text><path d="M518 161h25" stroke="#24806d"/><text x="549" y="164" font-size="10">SCK</text>
+<text x="400" y="177" font-size="10">5  MOSI</text><path d="M518 174h25" stroke="#24806d"/><text x="549" y="177" font-size="10">MOSI</text>
+<text x="400" y="190" font-size="10">6  MISO</text><path d="M518 187h25" stroke="#24806d"/><text x="549" y="190" font-size="10">MISO</text>
+<text x="400" y="203" font-size="10">7  RADIO_RESET</text><path d="M518 200h25" stroke="#24806d"/><text x="549" y="203" font-size="10">RADIO_RESET</text>
+<text x="400" y="216" font-size="10">8  RADIO_BUSY</text><path d="M518 213h25" stroke="#24806d"/><text x="549" y="216" font-size="10">RADIO_BUSY</text>
+<text x="400" y="229" font-size="10">9  RADIO_RXEN</text><path d="M518 226h25" stroke="#24806d"/><text x="549" y="229" font-size="10">RADIO_RXEN</text>
+<text x="400" y="242" font-size="10">10  RADIO_TXEN</text><path d="M518 239h25" stroke="#24806d"/><text x="549" y="242" font-size="10">RADIO_TXEN</text>
+<text x="400" y="255" font-size="10">11  RADIO_IRQ</text><path d="M518 252h25" stroke="#24806d"/><text x="549" y="255" font-size="10">RADIO_IRQ</text></g></svg>

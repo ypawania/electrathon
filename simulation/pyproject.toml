@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "electrathon-simulation"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+gym = ["gymnasium>=0.29,<2", "numpy>=1.26,<3"]
+rl = ["stable-baselines3>=2.6,<3", "gymnasium>=0.29,<2", "numpy>=1.26,<3"]
+
+[tool.setuptools]
+packages = ["simulation", "simulation.scripts"]
+package-dir = { simulation = "." }
